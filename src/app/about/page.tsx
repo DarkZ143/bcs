@@ -306,7 +306,7 @@ export default function AboutPage() {
                     innovators who share our passion for building the future.
                 </p>
                 <Link
-                    href="/career"
+                    href="/careers"
                     className="inline-block bg-yellow-400 text-yellow-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition"
                 >
                     Visit Career Page →
